@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

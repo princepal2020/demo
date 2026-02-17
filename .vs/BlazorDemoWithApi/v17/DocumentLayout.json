@@ -1,0 +1,497 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.client\\pages\\users\\userdata.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi.client\\pages\\users\\userdata.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.client\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi.client\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.client\\mdluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi.client\\mdluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\repository\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\repository\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\modal\\mdluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\modal\\mdluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\middleware\\jwtmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\middleware\\jwtmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.client\\sortextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33AA3F03-B3B9-4E99-84B9-771D12AD5054}|BlazorDemoWithApi\\BlazorDemoWithApi.Client\\BlazorDemoWithApi.Client.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi.client\\sortextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\pages\\_host.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\pages\\_host.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\blazordemowithapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\repositoryi\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\repositoryi\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\repository\\tokengenraterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\repository\\tokengenraterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\repositoryi\\itokengenraterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\repositoryi\\itokengenraterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi.apidata\\logs\\2025-11-21\\error.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1FAF0198-3A9A-424A-9065-B22B9F7700F5}|BlazorDemoWithApi.ApiData\\BlazorDemoWithApi.ApiData.csproj|solutionrelative:blazordemowithapi.apidata\\logs\\2025-11-21\\error.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|d:\\pankaj pal\\demouse\\blazordemowithapi\\blazordemowithapi\\blazordemowithapi\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{195E9343-3AED-4A8D-ADB4-2EE3F40C6AEF}|BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj|solutionrelative:blazordemowithapi\\blazordemowithapi\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\_Imports.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\_Imports.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T10:36:32.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Program.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Program.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:28:31.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Hubs\\ChatHub.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAlwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T04:53:00.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Userdata.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Pages\\Users\\Userdata.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Pages\\Users\\Userdata.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Pages\\Users\\Userdata.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\Pages\\Users\\Userdata.razor",
+              "ViewState": "AgIAAB0CAAAAAAAAAAAowDECAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T09:03:56.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MdlUser.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\MdlUser.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\MdlUser.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\MdlUser.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\MdlUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:05:22.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\appsettings.json",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\appsettings.json",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\appsettings.json",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T08:34:04.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Repository\\UserRepo.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Repository\\UserRepo.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Repository\\UserRepo.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Repository\\UserRepo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwCYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:53:51.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\App.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\App.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\App.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T07:05:29.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtMiddleware.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Middleware\\JwtMiddleware.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Middleware\\JwtMiddleware.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Middleware\\JwtMiddleware.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Middleware\\JwtMiddleware.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAowFEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:48:43.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:17:20.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\ChatMessage.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\ChatMessage.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\ChatMessage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:09:06.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\_Imports.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\_Imports.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T09:56:58.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T05:39:14.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MdlUser.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Modal\\MdlUser.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Modal\\MdlUser.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Modal\\MdlUser.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Modal\\MdlUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:04:56.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Controllers\\UserController.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:50:08.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Program.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Program.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T06:44:47.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SortExtensions.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\SortExtensions.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\SortExtensions.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.Client\\SortExtensions.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi.Client\\SortExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:25:53.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Program.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Program.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:58:16.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Routes.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Routes.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T06:50:10.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Host.cshtml.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml.cs",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\_Host.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:02:27.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BlazorDemoWithApi.csproj",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T07:07:55.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUserRepo.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\RepositoryI\\IUserRepo.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\RepositoryI\\IUserRepo.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\RepositoryI\\IUserRepo.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\RepositoryI\\IUserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:53:13.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TokenGenrateRepo.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Repository\\TokenGenrateRepo.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Repository\\TokenGenrateRepo.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Repository\\TokenGenrateRepo.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Repository\\TokenGenrateRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:06:00.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITokenGenrateRepo.cs",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\RepositoryI\\ITokenGenrateRepo.cs",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\RepositoryI\\ITokenGenrateRepo.cs",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\RepositoryI\\ITokenGenrateRepo.cs",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\RepositoryI\\ITokenGenrateRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:07:05.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Error.txt",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Logs\\2025-11-21\\Error.txt",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi.ApiData\\Logs\\2025-11-21\\Error.txt",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi.ApiData\\Logs\\2025-11-21\\Error.txt",
+              "RelativeToolTip": "BlazorDemoWithApi.ApiData\\Logs\\2025-11-21\\Error.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-21T09:20:30.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T09:47:11.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T06:30:37.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Weather.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T09:35:50.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Home.razor",
+              "ToolTip": "D:\\Pankaj Pal\\DemoUse\\BlazorDemoWithApi\\BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "BlazorDemoWithApi\\BlazorDemoWithApi\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T06:28:57.522Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

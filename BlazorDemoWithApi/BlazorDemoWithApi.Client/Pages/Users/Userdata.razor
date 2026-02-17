@@ -1,0 +1,744 @@
+﻿@page "/userdata"
+@using BlazorDemoWithApi.ApiData.Modal
+@using Microsoft.AspNetCore.SignalR.Client
+@inject NavigationManager NavigationManager
+@inject HttpClient httpClient
+@inject IJSRuntime jsRuntime
+@rendermode InteractiveServer
+
+<h3>Add New Employee</h3>
+@if (!string.IsNullOrEmpty(notificationMessage))
+{
+    <div class="alert alert-success mt-2">
+        @notificationMessage
+    </div>
+  
+
+}
+
+@* <style >
+    .user-msg {
+        background-color: #d1ecf1; 
+        display: inline-block; 
+        padding: 5px 6px !important; 
+        border-radius: 10px;
+        margin-bottom: 6px; 
+        max-width: 80%;
+        position: relative;
+        word-wrap: break-word;
+    }
+
+    .bot-msg {
+        background-color: #f8f9fa; /* light gray */
+        display: inline-block;
+        padding: 5px 6px !important;
+        border-radius: 10px;
+        margin-bottom: 6px;
+        max-width: 80%;
+        position: relative;
+        word-wrap: break-word;
+    }
+
+</style> *@
+<style>
+    .user-msg {
+        background-color: #cbefaf; /* #dcf8c6; */ /* WhatsApp green */
+        display: inline-block;
+        padding: 8px 12px;
+        border-radius: 18px;
+        margin-bottom: 6px;
+        max-width: 70%;
+        word-wrap: break-word;
+        float: right;
+        clear: both;
+        position: relative;
+    }
+
+    .bot-msg {
+        background-color: #f1f1f1; /* WhatsApp white */
+        display: inline-block;
+        padding: 8px 12px;
+        border-radius: 18px;
+        margin-bottom: 6px;
+        max-width: 70%;
+        word-wrap: break-word;
+        float: left;
+        clear: both;
+        position: relative;
+    }
+
+    /* Optional: small shadow for depth */
+    .user-msg, .bot-msg {
+        box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    }
+
+    .conversation-compose {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-end;
+        overflow: hidden;
+        height: 40px;
+        width: 100%;
+        z-index: 2;
+    }
+
+        .conversation-compose div,
+        .conversation-compose input {
+            background: #fff;
+            height: 100%;
+        }
+
+        .conversation-compose .emoji {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            border-radius: 50% 0 0 50%;
+            flex: 0 0 auto;
+            margin-left: 8px;
+            width: 38px;
+            height: 38px;
+        }
+
+        .conversation-compose .input-msg {
+            border: 0;
+            flex: 1 1 auto;
+            font-size: 14px;
+            margin: 0;
+            outline: none;
+            min-width: 50px;
+            height: 38px;
+        }
+
+        .conversation-compose .photo {
+            flex: 0 0 auto;
+            border-radius: 0 30px 30px 0;
+            text-align: center;
+            width: auto;
+            display: flex;
+            padding-right: 6px;
+            height: 38px;
+        }
+
+            .conversation-compose .photo img {
+                display: block;
+                color: #7d8488;
+                font-size: 24px;
+                transform: translate(-50%, -50%);
+                position: relative;
+                top: 50%;
+                margin-left: 10px;
+            }
+
+
+        .conversation-compose .send {
+            background: transparent;
+            border: 0;
+            cursor: pointer;
+            flex: 0 0 auto;
+            margin-right: 8px;
+            padding: 0;
+            position: relative;
+            outline: none;
+            margin-left: .5rem;
+        }
+
+            .conversation-compose .send .circle {
+                background: #008a7c;
+                border-radius: 50%;
+                color: #fff;
+                position: relative;
+                width: 38px;
+                height: 38px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+                .conversation-compose .send .circle i {
+                    font-size: 24px;
+                    margin-left: 1px;
+                }
+
+    .send-btn {
+        background-color: #25D366; /* WhatsApp green */
+        border: none;
+        color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%; /* round button */
+        display: flex;
+        align-items: center; /* vertical center */
+        justify-content: center; /* horizontal center */
+        cursor: pointer;
+        font-size: 1.2rem;
+    }
+
+        .send-btn:hover {
+            background-color: #128C7E; /* slightly darker on hover */
+        }
+
+</style>
+<button class="btn btn-success mb-2" @onclick="UserAdd"> Employee <i class="fa fa-plus"></i></button>
+-
+<select class="form-select" @onchange="DropdownOnChange">
+    <option value="">-- Select Option --</option>
+    @if (users != null)
+    {
+        foreach (var item in users)
+        {
+            <option value="@item.Id">@item.FullName</option>
+        }
+    }
+</select>
+@if (users == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (users.Count == 0)
+{
+    <p>No employees found.</p>
+}
+else
+{
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th @onclick="@(() => SortBy("Id"))">ID <i class="@GetSortIcon("Id")"></i></th>
+                <th @onclick="@(() => SortBy("FullName"))">Name <i class="@GetSortIcon("FullName")"></i></th>
+                <th>Email</th>
+                <th @onclick="@(() => SortBy("Phone"))">Phone <i class="@GetSortIcon("Phone")"></i></th>
+                <th>Hire Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var user in PagedUsers)
+            {
+                <tr>
+                    <td>@user.Id</td>
+                    <td>@user.FullName</td>
+                    <td>@user.Email</td>
+                    <td>@user.Phone</td>
+                    <td>@user.HireDate.ToString("dd/MM/yyyy")</td>
+                    <td>
+                        <button class="btn btn-sm btn-primary" @onclick="() => EditUser(user.Id, true)">
+                            <i class="fa fa-edit"></i>
+                        </button>
+                        <button class="btn btn-sm btn-danger" @onclick="() => ConfirmDelete(user.Id)">
+                            <i class="fa fa-trash"></i>
+                        </button>
+                        <button class="btn btn-sm btn-info" @onclick="() => EditUser(user.Id, false)">
+                            <i class="fa fa-eye text-white"></i>
+                        </button>
+
+                        <button class="btn btn-sm btn-warning" @onclick="() => chatBox(user.Id)">
+                            <i class="far fa-comment text-white"></i>
+
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <!-- Pagination -->
+    <div class="d-flex justify-content-between align-items-center">
+        <div>
+            Showing @((currentPage - 1) * pageSize + 1)
+            to @Math.Min(currentPage * pageSize, totalRecords)
+            of @totalRecords entries
+        </div>
+
+        <div>
+            <button class="btn btn-light btn-sm mx-1" @onclick="FirstPage" disabled="@(currentPage == 1)">«</button>
+            <button class="btn btn-light btn-sm mx-1" @onclick="PrevPage" disabled="@(currentPage == 1)">‹</button>
+
+            @foreach (var pageNumber in PageNumbersToShow())
+            {
+                <button class="btn @(currentPage == pageNumber ? "btn-primary" : "btn-light") btn-sm mx-1"
+                        @onclick="() => GoToPage(pageNumber)">
+                    @pageNumber
+                </button>
+            }
+
+            <button class="btn btn-light btn-sm mx-1" @onclick="NextPage" disabled="@(currentPage == totalPages)">›</button>
+            <button class="btn btn-light btn-sm mx-1" @onclick="LastPage" disabled="@(currentPage == totalPages)">»</button>
+        </div>
+    </div>
+}
+
+@if (!deletemsg && !string.IsNullOrEmpty(message))
+{
+    <div class="alert mt-2 @clsclass">@message</div>
+}
+
+<!-- CHAT WINDOW -->
+@if (showChatBox)
+{
+    if (chatUserId != 0)
+    {
+        <div class="modal show d-block" tabindex="-1" style="background-color: rgba(0,0,0,0.5);display: flex;justify-content: center; align-items: center; height: 100vh;">
+            @*  <div class="modal fade" id="exampleModalLong" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true"> *@
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title">
+                            Chat with User: @usename @* @chatUserId *@
+                        </h5>
+                        <button type="button" class="btn-close" @onclick="CloseChat"></button>
+                    </div>
+
+                    <div class="modal-body" style="background:radial-gradient(#adb5bd, transparent)">
+                        <div id="chatContainer" style="max-height: 400px; overflow-y: auto; padding: 10px;height:350px">
+                            @foreach (var msg in messages)
+                            {
+                                string classu;
+                                string displayMsg = msg;
+
+                                if (msg.StartsWith("User: "))
+                                {
+                                    classu = "bot-msg";
+                                    displayMsg = msg.Substring(6);
+                                }
+                                else
+                                {
+                                    classu = "user-msg";
+                                    displayMsg = msg.Length > 5 ? msg.Substring(5) : msg;
+                                }
+
+                                <div class="@classu">@displayMsg</div>
+                            }
+                            @foreach (var msg in filemessage)
+                            {
+                                <div class="p-1 @msg.CssClass">
+                                    @if (msg.IsFile)
+                                    {
+                                        <!-- Document icon + filename -->
+                                        <i class="fas fa-file-alt me-2"></i>
+                                        <a href="@msg.FileUrl" download>@msg.FileName</a>
+                                    }
+                                    else
+                                    {
+                                        @msg.Text
+                                    }
+                                </div>
+                            }
+
+                        </div>
+
+
+
+
+
+
+                        <forms class="conversation-compose">
+                            <div class="emoji">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" id="smiley" x="3147" y="3209"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.153 11.603c.795 0 1.44-.88 1.44-1.962s-.645-1.96-1.44-1.96c-.795 0-1.44.88-1.44 1.96s.645 1.965 1.44 1.965zM5.95 12.965c-.027-.307-.132 5.218 6.062 5.55 6.066-.25 6.066-5.55 6.066-5.55-6.078 1.416-12.13 0-12.13 0zm11.362 1.108s-.67 1.96-5.05 1.96c-3.506 0-5.39-1.165-5.608-1.96 0 0 5.912 1.055 10.658 0zM11.804 1.01C5.61 1.01.978 6.034.978 12.23s4.826 10.76 11.02 10.76S23.02 18.424 23.02 12.23c0-6.197-5.02-11.22-11.216-11.22zM12 21.355c-5.273 0-9.38-3.886-9.38-9.16 0-5.272 3.94-9.547 9.214-9.547a9.548 9.548 0 0 1 9.548 9.548c0 5.272-4.11 9.16-9.382 9.16zm3.108-9.75c.795 0 1.44-.88 1.44-1.963s-.645-1.96-1.44-1.96c-.795 0-1.44.878-1.44 1.96s.645 1.963 1.44 1.963z" fill="#7d8489" /></svg>
+                            </div>
+                            <input class="input-msg" @bind="newMessage"
+                                   @onkeypress="HandleKey" name="input" placeholder="Type a mes.." autocomplete="off" autofocus>
+                            <div class="photo">
+                                <label for="fileInput" style="cursor:pointer;">
+                                    <img src="https://i.ibb.co/zNL2yg0/ib-attach.png" alt="" width="25" height="25">
+                                </label>
+                                <img src="https://i.ibb.co/vHXYtHF/ib-camera.png" alt="" width="25" height="25">
+                                <InputFile id="fileInput" OnChange="HandleFileSelected" accept=".pdf,.txt" style="display:none;" />
+                            </div>
+                            &nbsp;
+                            <button class="send-btn" @onclick="SendMessage">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+
+                        </forms>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    }
+}
+
+<!-- Add/Edit Employee Modal -->
+@if (empadd)
+{
+    <div class="modal show d-block" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">@((isEditMode ? "Edit Employee" : "Add New Employee"))</h5>
+                    <button type="button" class="btn-close" @onclick="CloseModal"></button>
+                </div>
+                <div class="modal-body">
+                    <EditForm Model="@newEmployee" OnValidSubmit="AddOrUpdateEmployee">
+                        <DataAnnotationsValidator />
+
+
+                        <div class="mb-2 d-none">
+                            <label>Employee ID</label>
+                            <InputNumber @bind-Value="newEmployee.Id" class="form-control" readonly />
+                            <ValidationMessage For="@(() => newEmployee.Id)" />
+                        </div>
+
+                        <div class="mb-2">
+                            <InputText @bind-Value="newEmployee.FullName" placeholder="Full Name" class="form-control" readonly="@readlag" />
+                            <ValidationMessage For="@(() => newEmployee.FullName)" />
+                        </div>
+                        <div class="mb-2">
+                            <InputText @bind-Value="newEmployee.Email" placeholder="Email" class="form-control" readonly="@readlag" />
+                            <ValidationMessage For="@(() => newEmployee.Email)" />
+                        </div>
+                        <div class="mb-2">
+                            @* <input type="text"
+                                   class="form-control"
+                                   @bind="newEmployee.Phone"
+                                   placeholder="Phone"
+                                   readonly="@readlag"
+                                   oninput="this.value = this.value.replace(/[^0-9]/g, '')" />
+
+                            <ValidationMessage For="@(() => newEmployee.Phone)" /> *@
+
+                            <InputText @bind-Value="newEmployee.Phone" placeholder="Phone" class="form-control" readonly="@readlag" />
+                            <ValidationMessage For="@(() => newEmployee.Phone)" />
+                        </div>
+                        <div class="mb-2">
+                            <InputText @bind-Value="newEmployee.Department" placeholder="Department" class="form-control" readonly="@readlag" />
+                            <ValidationMessage For="@(() => newEmployee.Department)" />
+                        </div>
+                        <div class="mb-2">
+                            <InputDate @bind-Value="newEmployee.HireDate" class="form-control" readonly="@readlag" />
+                        </div>
+                        @if (!readlag)
+                        {
+                            <button type="submit" class="btn btn-primary">@((isEditMode ? "Update" : "Submit"))</button>
+                        }
+
+                    </EditForm>
+                    @if (deletemsg && !string.IsNullOrEmpty(message))
+                    {
+                        <div class="alert mt-2 @clsclass">@message</div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal-backdrop fade show"></div>
+}
+
+<!-- Delete Confirmation Modal -->
+@if (showDeleteConfirmation)
+{
+    <div class="modal show d-block" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirm Delete</h5>
+                    <button type="button" class="btn-close" @onclick="CloseModal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Are you sure you want to delete this user?</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" @onclick="CloseModal">Cancel</button>
+                    <button class="btn btn-danger" @onclick="DeleteUserConfirmed">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal-backdrop fade show"></div>
+}
+
+@code {
+  
+    private IBrowserFile selectedFile;
+    private void HandleFileSelected(InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+
+        if (!(selectedFile.Name.EndsWith(".pdf") || selectedFile.Name.EndsWith(".txt")))
+        {
+            selectedFile = null;
+            // Optional: show error to user
+            Console.WriteLine("Only PDF or TXT files allowed.");
+        }
+    }
+
+    // -------- CHAT --------
+    private string classu;
+    private string notificationMessage;
+    private string selectedValue = "";
+    private bool showChatBox = false;
+    private List<string> messages = new();
+    private string newMessage = "";
+    private HubConnection hubConnection;
+    private bool isConnected = false;
+    private int chatUserId = 0;
+    private int senderidu = 0;
+    private string dspy;
+    private string usename;
+
+    private async Task chatBox(int userids)
+    {
+        senderidu = userids;
+        showChatBox = true;
+
+        messages.Clear();
+        await ConnectToHub();
+    }
+    private void DropdownOnChange(ChangeEventArgs e)
+    {
+        // Parse the selected value from the dropdown
+        if (int.TryParse(e.Value?.ToString(), out int selectedUserId))
+        {
+            chatUserId = selectedUserId;
+
+        }
+        var user = users.FirstOrDefault(u => u.Id == selectedUserId);
+        if (user != null)
+        {
+            usename = user.FullName; // Get the name
+        }
+    }
+    private void CloseChat() => showChatBox = false;
+
+    private async Task ConnectToHub()
+    {
+        hubConnection = new HubConnectionBuilder()
+            .WithUrl(NavigationManager.ToAbsoluteUri($"/chathub?userId={chatUserId}"))
+            .WithAutomaticReconnect()
+            .Build();
+        hubConnection.On<ChatMessage>("ReceiveMessage", (chatMsg) =>
+        {
+            InvokeAsync(() =>
+            {
+                // If the sender is the current user, show "Me"
+                string displayName = chatMsg.Sender == senderidu.ToString() ? "Me" : "User";
+                dspy = displayName;
+
+                messages.Add($"{displayName}: {chatMsg.message}");
+
+                StateHasChanged();
+            });
+
+
+
+        });
+        hubConnection.On<string>("ReceiveNewUserNotification", (userName) =>
+       {
+           InvokeAsync(() =>
+   {
+       notificationMessage = $"New user added: {userName}";
+       StateHasChanged();
+   });
+       });
+        await hubConnection.StartAsync();
+        isConnected = true;
+
+        // messages.Add($"Connected to chat with user {chatUserId}");
+    }
+    private List<ChatMessagei> filemessage = new();
+
+    private async Task SendMessage()
+    {
+        // if (selectedFile != null)
+        // {
+        //     var buffer = new byte[selectedFile.Size];
+        //     await selectedFile.OpenReadStream().ReadAsync(buffer);
+        //     string base64 = Convert.ToBase64String(buffer);
+        //     string fileUrl = $"data:{selectedFile.ContentType};base64,{base64}";
+
+        //     filemessage.Add(new ChatMessagei
+        //     {
+        //         IsFile = true,
+        //         FileName = selectedFile.Name,
+        //         FileType = selectedFile.ContentType,
+        //         FileUrl = fileUrl,
+        //         CssClass = "user-msg"
+        //     });
+
+        //     selectedFile = null; // reset after send
+        // }
+        if (string.IsNullOrWhiteSpace(newMessage)) return;
+
+        await hubConnection.InvokeAsync("SendPrivateMessage", senderidu.ToString(), newMessage, chatUserId);
+
+        messages.Add(newMessage);
+        newMessage = "";
+    }
+
+    private void HandleKey(KeyboardEventArgs e)
+    {
+        if (e.Key == "Enter")
+            _ = SendMessage();
+    }
+
+
+    // ========= REST OF YOUR CODE (unchanged) =========
+
+    private List<MdlUser> users;
+    private MdlUser newEmployee = new MdlUser { HireDate = DateTime.Today };
+    private bool empadd = false;
+    private bool isEditMode = false;
+    private bool showDeleteConfirmation = false;
+    private bool deletemsg = false;
+    private string message;
+    private string clsclass = "alert-info";
+    private int userIdToDelete;
+    private bool readlag = false;
+    private int currentPage = 1;
+    private int pageSize = 5;
+    private int pageButtonCount = 5;
+    private string currentSortColumn = "Id";
+    private bool ascending = true;
+    private int totalRecords => users?.Count ?? 0;
+    private int totalPages => (int)Math.Ceiling((double)totalRecords / pageSize);
+
+    protected override async Task OnInitializedAsync() => await LoadUsers();
+
+    private async Task LoadUsers()
+    {
+       
+        users = await httpClient.GetFromJsonAsync<List<MdlUser>>("api/User/AllUserliast") ?? new();
+    }
+
+    string GetSortIcon(string column)
+    {
+        if (currentSortColumn != column) return "";
+        return ascending ? "fa fa-arrow-up" : "fa fa-arrow-down";
+    }
+
+    void SortBy(string column)
+    {
+        if (currentSortColumn == column)
+            ascending = !ascending;
+        else
+        {
+            currentSortColumn = column;
+            ascending = true;
+        }
+
+        currentPage = 1;
+    }
+
+    private IEnumerable<MdlUser> PagedUsers =>
+        users?
+        .OrderByDynamic(currentSortColumn, ascending)
+        .Skip((currentPage - 1) * pageSize)
+        .Take(pageSize);
+
+    private void UserAdd()
+    {
+        empadd = true;
+        isEditMode = false;
+        readlag = false;
+        newEmployee = new MdlUser { HireDate = DateTime.Today };
+        message = "";
+    }
+
+    private void EditUser(int id, bool editable)
+    {
+        readlag = !editable;
+        var user = users.First(u => u.Id == id);
+
+        newEmployee = new MdlUser
+        {
+            Id = user.Id,
+            FullName = user.FullName,
+            Email = user.Email,
+            Phone = user.Phone,
+            Department = user.Department,
+            HireDate = user.HireDate
+        };
+
+        isEditMode = true;
+        empadd = true;
+        message = "";
+    }
+
+    private void ConfirmDelete(int id)
+    {
+        userIdToDelete = id;
+        showDeleteConfirmation = true;
+    }
+
+    private void CloseModal()
+    {
+        empadd = false;
+        showDeleteConfirmation = false;
+    }
+
+    private async Task AddOrUpdateEmployee()
+    {
+        await ConnectToHub();
+        HttpResponseMessage response = isEditMode
+            ? await httpClient.PutAsJsonAsync("api/User/Userupdate", newEmployee)
+            : await httpClient.PostAsJsonAsync("api/User/Userinsert", newEmployee);
+
+        if (response.IsSuccessStatusCode)
+        {
+            message = isEditMode ? "Employee updated!" : "Employee added!";
+            clsclass = "alert-success";
+            await hubConnection.SendAsync("SendNewUserNotification", newEmployee.FullName);
+            await LoadUsers();
+        }
+        else
+        {
+            message = "Operation failed";
+            clsclass = "alert-danger";
+        }
+
+        deletemsg = true;
+        // await Task.Delay(3000);
+        // message = "";
+        // deletemsg = false;
+
+        empadd = true;
+    }
+
+    private async Task DeleteUserConfirmed()
+    {
+        var response = await httpClient.SendAsync(new HttpRequestMessage
+        {
+            Method = HttpMethod.Delete,
+            RequestUri = new Uri($"api/User/Userdelete", UriKind.Relative),
+            Content = JsonContent.Create(userIdToDelete)
+        });
+
+
+        if (response.IsSuccessStatusCode)
+        {
+            users.Remove(users.First(u => u.Id == userIdToDelete));
+            message = "Employee deleted!";
+            clsclass = "alert-success";
+        }
+        else
+        {
+            message = "Delete failed!";
+            clsclass = "alert-danger";
+        }
+
+        //deletemsg = true;
+        // await Task.Delay(3000);
+
+        // message = "";
+        deletemsg = false;
+        showDeleteConfirmation = false;
+        await LoadUsers();
+    }
+
+    private void NextPage() { if (currentPage < totalPages) currentPage++; }
+    private void PrevPage() { if (currentPage > 1) currentPage--; }
+    private void GoToPage(int page) => currentPage = page;
+    private void FirstPage() => currentPage = 1;
+    private void LastPage() => currentPage = totalPages;
+
+    private IEnumerable<int> PageNumbersToShow()
+    {
+        int start = ((currentPage - 1) / pageButtonCount) * pageButtonCount + 1;
+        int end = Math.Min(start + pageButtonCount - 1, totalPages);
+
+        for (int i = start; i <= end; i++) yield return i;
+    }
+}
